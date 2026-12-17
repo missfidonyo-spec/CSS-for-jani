@@ -1,58 +1,58 @@
-# 3 био для JanitorAI в стиле шаблона «Mafia Bot Bio Template»
+# 3 JanitorAI bios in the "Mafia Bot Bio Template" style
 
-Каждый файл — **готовый HTML-код целиком**, который вставляется в поле био (Description / Bio) персонажа на JanitorAI. Просто открой файл, скопируй всё содержимое и вставь в поле.
+Each file is **complete, ready-to-paste HTML** that goes straight into a character's bio field (Description / Bio) on JanitorAI. Just open the file, copy everything and paste it into the field.
 
-| Файл | Тематика | Кто главный герой | Настроение |
+| File | Theme | Main character | Mood |
 |---|---|---|---|
-| `01-vampire-clan.html` | Готическое тёмное фэнтези | Адриан Вальмонт — глава вампирского Дома | «Дом Вальмонт»: бордово-фиолетовая готика, 10 персонажей в 3 группах |
-| `02-cyberpunk-syndicate.html` | Киберпанк / неон-нуар | Кай Вэйл — куратор синдиката «Омега-9» | Неоново-синий с бирюзой и маджентой, 10 персонажей в 3 группах |
-| `03-witch-coven.html` | Славянское тёмное фэнтези | Мирослава Ветрова — старшая жрица ковена «Чёрная рябина» | Лесной зелёно-золотой, 10 персонажей в 3 группах |
+| `01-vampire-clan.html` | Gothic dark fantasy | Adrian Valmont — head of the vampire House | "House Valmont": burgundy-violet gothic, 10 characters in 3 groups |
+| `02-cyberpunk-syndicate.html` | Cyberpunk / neon noir | Kai Vale — curator of the "Omega-9" syndicate | Neon blue with teal and magenta, 10 characters in 3 groups |
+| `03-witch-coven.html` | Slavic dark fantasy | Miroslava Vetrova — high priestess of the "Black Rowan" coven | Forest green-and-gold, 10 characters in 3 groups |
 
-## Что есть в каждом шаблоне
+## What's inside every template
 
-- Хук-фраза и блок **Trigger Warning**
-- **6 интро** в горизонтальной прокрутке (карточки 265px)
-- **Обзор «Дома/Синдиката/Ковена»**: большая картинка-баннер, слоган, история, лор, цитата
-- **Связи** (4 карточки-статуса)
-- **Персонажи**: раскрывающиеся группы (`<details>`), внутри — карточки персонажей: текущий персонаж, NPC, «в планах», персонаж с 1 ботом (ссылка), персонаж с несколькими ботами (раскрывающийся список ссылок)
-- **Твоя роль** + **Свобода творчества**
-- **Сеттинг** (время / место / принадлежность)
-- **Кто такой(ая) NAME?**: баннер, имя, возраст/рост/знак, описание, цитата с подписью
-- **За пределами истории**: карточка Discord-сообщества и карточка соцсети
-- **Заметка автора**
+- A hook line and a **Trigger Warning** block
+- **6 intros** in a horizontal scroll (265px cards)
+- A **"House / Syndicate / Coven" overview**: large banner image, tagline, history, lore, quote
+- **Bonds** (4 status cards)
+- **Characters**: collapsible groups (`<details>`) containing character cards: main character, NPC, "planned", a character with 1 bot (link), a character with several bots (collapsible list of links)
+- **Your Role** + **Freedom of Creation**
+- **Setting** (time / place / allegiance)
+- **Who is NAME?**: banner, name, age/height/sign, description, quote with caption
+- **Beyond the story**: Discord community card and social media card
+- **Author's note**
 
-## Что нужно заменить перед публикацией
+## What to replace before publishing
 
-Найди и замени по всему файлу (Ctrl+H в любом редакторе):
+Find and replace across the whole file (Ctrl+H in any editor):
 
-| Плейсхолдер | Что вставить |
+| Placeholder | What to put in |
 |---|---|
-| `FAMILY IMAGE LINK HERE` | прямая ссылка на баннер группы/дома (встречается 2 раза: в CSS `url(...)` и в `<img src>`) |
-| `CHARACTER IMAGE LINK HERE` | прямая ссылка на арт главного героя (2 раза) |
-| `IMAGE LINK HERE` | ссылки на арты персонажей в карточках (по 1 разу на карточку) |
-| `ICON LINK HERE` | иконка/логотип сообщества (квадратная, лучше 256×256) |
-| `BOT LINK HERE` | ссылки на страницы ваших ботов (JanitorAI) |
-| `DISCORD LINK HERE` | ссылка-приглашение на Discord-сервер |
-| `SOCIAL LINK HERE` | ссылка на Telegram / Boosty / соцсеть |
-| `@username` | ваш ник в соцсети |
-| `Telegram.` | название вашей соцсети/платформы, если не Telegram |
+| `FAMILY IMAGE LINK HERE` | direct link to the group/House banner (appears 2 times: in the CSS `url(...)` and in `<img src>`) |
+| `CHARACTER IMAGE LINK HERE` | direct link to the main character's art (2 times) |
+| `IMAGE LINK HERE` | links to character art in the cards (once per card) |
+| `ICON LINK HERE` | community icon/logo (square, 256×256 works best) |
+| `BOT LINK HERE` | links to your bot pages (JanitorAI) |
+| `DISCORD LINK HERE` | Discord server invite link |
+| `SOCIAL LINK HERE` | link to Telegram / Boosty / your social network |
+| `@username` | your handle on that social network |
+| `Telegram.` | the name of your social network/platform, if it isn't Telegram |
 
-Также на странице остались тексты-«рыба» для карточек — замени имена, роли, описания и названия ботов на свои.
+The cards also contain demo filler texts — replace the names, roles, descriptions and bot titles with your own.
 
-> Текстура фона (`https://files.catbox.moe/v8bzft.png`) взята из оригинального шаблона по ссылке. Если захочешь свою — просто замени этот URL по всему файлу на свою прямую ссылку (лучше тёмную полупрозрачную PNG).
+> The background texture (`https://files.catbox.moe/v8bzft.png`) comes from the original template linked above. If you want your own, just replace this URL across the whole file with your direct link (a dark semi-transparent PNG works best).
 
-## Основные цвета (если захочешь перекрасить)
+## Main colors (if you want to recolor)
 
-| Вариант | Фон | Главный акцент | Яркий акцент | Текст | Рамки | Символ |
+| Variant | Background | Main accent | Bright accent | Text | Borders | Symbol |
 |---|---|---|---|---|---|---|
-| Вампиры | `#060409` / `#08060c` | `#b3244a` | `#c72c53` | `#cbc2d2` | `#453a4e` | ❦ |
-| Киберпанк | `#050a12` | `#18c5e0` | `#35e0f5` / `#ff3b86` | `#c2cfdc` | `#26384d` | ◈ |
-| Ковен | `#060b08` | `#d4a24a` | `#6fb37f` | `#c3cec0` | `#33463a` | ❧ |
+| Vampires | `#060409` / `#08060c` | `#b3244a` | `#c72c53` | `#cbc2d2` | `#453a4e` | ❦ |
+| Cyberpunk | `#050a12` | `#18c5e0` | `#35e0f5` / `#ff3b86` | `#c2cfdc` | `#26384d` | ◈ |
+| Coven | `#060b08` | `#d4a24a` | `#6fb37f` | `#c3cec0` | `#33463a` | ❧ |
 
-Быстрая перекраска: замени главный акцент (`#b3244a` / `#18c5e0` / `#d4a24a`) и фон (`#060409` / `#050a12` / `#060b08`) по всему файлу на свои цвета — остальные оттенки подобраны под них.
+Quick recolor: replace the main accent (`#b3244a` / `#18c5e0` / `#d4a24a`) and the background (`#060409` / `#050a12` / `#060b08`) across the whole file with your own colors — the other shades are matched to them.
 
-## Как проверить, как выглядит
+## How to preview
 
-Открой `preview.html` в браузере — сверху есть кнопки для переключения между тремя вариантами. Внутри превью выглядит так же, как будет в био.
+Open `preview.html` in a browser — there are buttons at the top to switch between the three variants. Inside, it looks the same as it will in the bio.
 
-> Если открыть сами файлы `01-...html`, `02-...html`, `03-...html` напрямую в браузере, кириллица может отобразиться «кракозябрами» — это не ошибка файла (он в UTF-8), просто у фрагмента нет `<meta charset>`. На JanitorAI при вставке всё отобразится корректно. Для просмотра используй `preview.html`.
+> If you open the `01-...html`, `02-...html` or `03-...html` files directly in a browser, non-ASCII text (Cyrillic, emoji) may look garbled — that is not a file error (the file is UTF-8); the fragment simply has no `<meta charset>`. On JanitorAI everything renders correctly when pasted. Use `preview.html` for local viewing.
