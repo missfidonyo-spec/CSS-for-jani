@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JanitorAI Bio Preview · Holiday Templates</title>
+<style>
+  html,body{margin:0;height:100%;background:#efe9f2;font-family:Georgia,'Times New Roman',serif;color:#4a3a56;}
+  .bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#fffafd;border-bottom:1px solid #e6d6ee;flex-wrap:wrap;}
+  .bar b{font-weight:normal;font-style:italic;color:#8a6aa0;margin-right:6px;}
+  button{cursor:pointer;padding:7px 15px;border-radius:999px;border:1px solid #dcc8e8;background:#fff;color:#5c4a63;font-family:inherit;font-size:13px;transition:.15s;}
+  button:hover{background:#f7f0ff;}
+  button.active{background:#f6efff;color:#4a2d6b;border-color:#b58ac9;box-shadow:0 2px 10px rgba(120,80,160,.18);}
+  button[data-v="1"].active{background:#eef6fd;color:#2f6b9a;border-color:#8cc0e8;box-shadow:0 2px 10px rgba(74,128,180,.22);}
+  button[data-v="2"].active{background:#fbf3e3;color:#1f5c43;border-color:#c59a4a;box-shadow:0 2px 10px rgba(120,84,40,.22);}
+  button[data-v="3"].active{background:#0f1530;color:#f0c97a;border-color:#b8862f;box-shadow:0 2px 12px rgba(240,201,122,.35);}
+  .wrap{height:calc(100% - 53px);overflow:auto;padding:18px 14px 28px;box-sizing:border-box;}
+  .frame{max-width:660px;margin:0 auto;}
+  iframe{display:block;width:100%;height:3700px;border:0;background:transparent;overflow:hidden;}
+  .hint{max-width:660px;margin:0 auto 10px;text-align:center;font-size:12px;font-style:italic;color:#9a86a8;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <b>Preview:</b>
+  <button data-v="1" class="active" onclick="show(1)">01 · Winter Wonderland</button>
+  <button data-v="2" onclick="show(2)">02 · Cozy Christmas</button>
+  <button data-v="3" onclick="show(3)">03 · Midnight Gold</button>
+</div>
+<div class="wrap">
+  <div class="hint">This is how the template looks inside a bio · scroll down to see every section</div>
+  <div class="frame"><iframe id="f" src="01-winter-wonderland.html" title="preview" scrolling="no" onload="fit()"></iframe></div>
+</div>
+<script>
+  const files = {1:'01-winter-wonderland.html', 2:'02-cozy-christmas.html', 3:'03-midnight-gold.html'};
+  function fit(){
+    try{
+      const d = document.getElementById('f').contentDocument;
+      const root = d && d.querySelector('body > div');
+      if (root) {
+        d.body.style.margin = '0';
+        d.documentElement.style.overflow = 'hidden';
+        document.getElementById('f').style.height = Math.ceil(root.getBoundingClientRect().height) + 'px';
+      }
+    }catch(e){}
+  }
+  function show(n){
+    document.getElementById('f').src = files[n];
+    document.querySelector('.wrap').scrollTop = 0;
+    document.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.v == n));
+  }
+</script>
+</body>
+</html>

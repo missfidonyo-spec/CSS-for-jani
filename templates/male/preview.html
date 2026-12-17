@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JanitorAI Bio Preview · Male Templates</title>
+<style>
+  html,body{margin:0;height:100%;background:#0d0d11;font-family:Georgia,'Times New Roman',serif;color:#cfc6bb;}
+  .bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#17161b;border-bottom:1px solid #2c2a33;flex-wrap:wrap;}
+  .bar b{font-weight:normal;font-style:italic;color:#9a9086;margin-right:6px;}
+  button{cursor:pointer;padding:7px 15px;border-radius:999px;border:1px solid #3a3744;background:#1f1e25;color:#c9c0b6;font-family:inherit;font-size:13px;transition:.15s;}
+  button:hover{background:#27252e;}
+  button.active{background:#2a2731;color:#efe4d2;border-color:#8a7f6d;box-shadow:0 2px 10px rgba(0,0,0,.4);}
+  button[data-v="1"].active{background:#241a16;color:#e6c98a;border-color:#a06a3a;box-shadow:0 2px 10px rgba(224,138,79,.25);}
+  button[data-v="2"].active{background:#07131f;color:#22d3ee;border-color:#22d3ee;box-shadow:0 2px 12px rgba(34,211,238,.30);}
+  button[data-v="3"].active{background:#121a14;color:#a9c795;border-color:#4a6b4b;box-shadow:0 2px 10px rgba(143,174,122,.25);}
+  .wrap{height:calc(100% - 53px);overflow:auto;padding:18px 14px 28px;box-sizing:border-box;}
+  .frame{max-width:660px;margin:0 auto;}
+  iframe{display:block;width:100%;height:3700px;border:0;background:transparent;overflow:hidden;}
+  .hint{max-width:660px;margin:0 auto 10px;text-align:center;font-size:12px;font-style:italic;color:#8d857c;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <b>Preview:</b>
+  <button data-v="1" class="active" onclick="show(1)">01 · Ashen Crown</button>
+  <button data-v="2" onclick="show(2)">02 · Neon Syndicate</button>
+  <button data-v="3" onclick="show(3)">03 · Nocturne Coven</button>
+</div>
+<div class="wrap">
+  <div class="hint">This is how the template looks inside a bio · scroll down to see every section</div>
+  <div class="frame"><iframe id="f" src="01-ashen-crown.html" title="preview" scrolling="no" onload="fit()"></iframe></div>
+</div>
+<script>
+  const files = {1:'01-ashen-crown.html', 2:'02-neon-syndicate.html', 3:'03-nocturne-coven.html'};
+  function fit(){
+    try{
+      const d = document.getElementById('f').contentDocument;
+      const root = d && d.querySelector('body > div');
+      if (root) {
+        d.body.style.margin = '0';
+        d.documentElement.style.overflow = 'hidden';
+        document.getElementById('f').style.height = Math.ceil(root.getBoundingClientRect().height) + 'px';
+      }
+    }catch(e){}
+  }
+  function show(n){
+    document.getElementById('f').src = files[n];
+    document.querySelector('.wrap').scrollTop = 0;
+    document.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.v == n));
+  }
+</script>
+</body>
+</html>

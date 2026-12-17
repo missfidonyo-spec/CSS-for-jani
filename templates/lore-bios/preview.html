@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Превью био для JanitorAI</title>
+<style>
+  html,body{margin:0;height:100%;background:#111;font-family:Georgia,'Times New Roman',serif;color:#ddd;}
+  .bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#0b0b0d;border-bottom:1px solid #2a2a2e;flex-wrap:wrap;}
+  .bar b{font-weight:normal;font-style:italic;color:#aaa;margin-right:6px;}
+  button{cursor:pointer;padding:7px 14px;border-radius:3px;border:1px solid #3a3a40;background:#17171a;color:#ddd;font-family:inherit;font-size:13px;}
+  button.active{border-color:#b3244a;background:#2a141c;}
+  button[data-v="2"].active{border-color:#18c5e0;background:#0c2230;}
+  button[data-v="3"].active{border-color:#d4a24a;background:#1f1d12;}
+  iframe{display:block;width:100%;height:calc(100% - 53px);border:0;background:#0a0a0c;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <b>Превью:</b>
+  <button data-v="1" class="active" onclick="show(1)">01 · Дом Вальмонт</button>
+  <button data-v="2" onclick="show(2)">02 · Омега-9</button>
+  <button data-v="3" onclick="show(3)">03 · Чёрная рябина</button>
+</div>
+<iframe id="f" src="01-vampire-clan.html" title="preview"></iframe>
+<script>
+  const files = {1:'01-vampire-clan.html', 2:'02-cyberpunk-syndicate.html', 3:'03-witch-coven.html'};
+  function show(n){
+    document.getElementById('f').src = files[n];
+    document.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.v == n));
+  }
+</script>
+</body>
+</html>
