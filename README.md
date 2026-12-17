@@ -2,13 +2,13 @@
 
 # 🌙 CSS for Jani
 
-**Готовые HTML/CSS-шаблоны био и оформления профиля для JanitorAI**
+**Готовые HTML/CSS-био-шаблоны для JanitorAI**
 
 *Красиво, бесплатно, без сборки: открыл превью → заменил текст и ссылки → вставил в био.*
 
-[![JanitorAI](https://img.shields.io/badge/JanitorAI-bio%20%26%20profile%20templates-8b5cf6?style=for-the-badge)](https://janitorai.com)
+[![JanitorAI](https://img.shields.io/badge/JanitorAI-bio%20templates-8b5cf6?style=for-the-badge)](https://janitorai.com)
 [![HTML + CSS](https://img.shields.io/badge/HTML%20%2B%20CSS-inline%20%C2%B7%20no%20build-e34f8a?style=for-the-badge)](#)
-[![Templates](https://img.shields.io/badge/13%20bio%20themes-%2B%20Moonlight%20Profile-2f9fb3?style=for-the-badge)](#-коллекция)
+[![Templates](https://img.shields.io/badge/13%20bio%20themes-ready%20to%20paste-2f9fb3?style=for-the-badge)](#-коллекция)
 [![License](https://img.shields.io/badge/License-MIT-d4a24a?style=for-the-badge)](LICENSE)
 
 **Русский** · [English](README.en.md)
@@ -23,7 +23,7 @@
 
 ## ✨ О проекте
 
-**CSS for Jani** — коллекция бесплатных шаблонов для **JanitorAI**: 13 тем для поля *Description / Bio* персонажа и отдельное оформление для профиля. Каждый шаблон — это один самодостаточный HTML-файл со встроенными стилями: никаких фреймворков, сборки и внешних файлов CSS. Открой файл, скопируй всё содержимое, замени плейсхолдеры на свой текст и картинки — и вставляй в поле био.
+**CSS for Jani** — коллекция бесплатных шаблонов для **JanitorAI**: 13 тем для поля *Description / Bio* персонажа. Каждый шаблон — это один самодостаточный HTML-файл со встроенными стилями: никаких фреймворков, сборки и внешних файлов CSS. Открой файл, скопируй всё содержимое, замени плейсхолдеры на свой текст и картинки — и вставляй в поле био.
 
 В коллекции есть:
 
@@ -31,8 +31,7 @@
 - 🗡️ **тёмные мужские** — средневековое фэнтези, неон-киберпанк, ведьмовство;
 - ❄️ **праздничные** — зима, Рождество и Новый год;
 - 📖 **сюжетные «Mafia-style» био** — с интро, лором, связями и карточками персонажей;
-- 💾 **киберпанк-досье** — био в виде секретного файла из Сети;
-- 🌙 **Moonlight Profile** — оформление профиля с луной, звёздами и блоком персонажей.
+- 💾 **киберпанк-досье** — био в виде секретного файла из Сети.
 
 ---
 
@@ -67,11 +66,7 @@
 <b>💾 Cyberpunk · Variant 05</b><br>
 <sub>Viola «Siren» — subject bio-file in the Net</sub>
 </td>
-<td align="center" width="33%">
-<a href="templates/profile-moonlight/"><img src="previews/moonlight-profile.jpg" width="250" alt="Moonlight Profile"></a><br>
-<b>🌙 Moonlight Profile</b><br>
-<sub>Оформление профиля: луна, звёзды, персонажи</sub>
-</td>
+<td align="center" width="33%"></td>
 </tr>
 </table>
 
@@ -191,19 +186,6 @@
 
 ---
 
-### 🌙 Moonlight Profile — оформление профиля
-
-Ночное небо, обложка с анимированной луной, облаками, падающими звёздами и бликом, светящаяся **лунная плашка** «about me», статус-бокс `ASTRAL LINK // ONLINE`, кнопки Telegram / Discord, строка с галереями и блок **Characters** с карточками персонажей (созвездия + аватар + ссылка на бота).
-
-- Адаптивная сетка профиля JanitorAI: телефон → планшет → десктоп.
-- Анимации на чистых CSS `@keyframes`; при `prefers-reduced-motion` отключаются автоматически.
-
-<img src="previews/moonlight-profile.jpg" width="420" alt="Moonlight Profile">
-
-Файл: [`templates/profile-moonlight/moon-profile.html`](templates/profile-moonlight/moon-profile.html) · подробности в [`README.md`](templates/profile-moonlight/README.md).
-
----
-
 ## 🚀 Как использовать
 
 1. **Посмотри, как выглядит.** Открой `preview.html` в папке нужного набора (или отдельный файл темы) в браузере.
@@ -221,7 +203,6 @@
 | **Feminine · Male · Holiday** | `#URL` (ссылки кнопок), `SERVER NAME`, `Telegram.`, `LINK`, `@HANDLE`, `Title`, `TEXT TEXT TEXT`, `Text`, `Text text…`. Имя персонажа вписывается в два пустых тега — в крупном заголовке и в подписи цитаты |
 | **Lore-bios** | `FAMILY IMAGE LINK HERE`, `CHARACTER IMAGE LINK HERE` (по 2 раза), `IMAGE LINK HERE`, `ICON LINK HERE`, `BOT LINK HERE`, `DISCORD LINK HERE`, `SOCIAL LINK HERE`, `@username`, `Telegram.` + тексты-рыба карточек |
 | **Cyberpunk · Variant 05** | `YOUR LINK` (3 портретных блока), `your_handle`, `BOT LINK HERE` (×3), `DISCORD LINK HERE`, `TELEGRAM LINK HERE` + демо-контент (Viola «Siren», клан «Whisper» и др.) |
-| **Moonlight Profile** | `she / her`, строка «about me», статус, ссылки Telegram / Discord / галерей, карточка персонажа (имя, аватар, ссылка) |
 
 ## 💡 Советы
 
@@ -244,8 +225,7 @@ CSS-for-jani/
     ├── male/                       # 3 тёмных шаблона + preview.html + README
     ├── holiday/                    # 3 праздничных шаблона + preview.html + README
     ├── lore-bios/                  # 3 сюжетных био «Mafia-style» + preview.html + README
-    ├── cyberpunk-variant-05/       # киберпанк-досье «Viola "Siren"» + preview.html + README
-    └── profile-moonlight/          # оформление профиля «Moonlight» + preview.html + README
+    └── cyberpunk-variant-05/       # киберпанк-досье «Viola "Siren"» + preview.html + README
 ```
 
 ## 📄 Лицензия

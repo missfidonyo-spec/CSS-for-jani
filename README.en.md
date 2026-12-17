@@ -2,13 +2,13 @@
 
 # 🌙 CSS for Jani
 
-**Ready-to-paste HTML/CSS bio templates and profile styling for JanitorAI**
+**Ready-to-paste HTML/CSS bio templates for JanitorAI**
 
 *Beautiful, free, no build step: open the preview → swap the text and links → paste into your bio.*
 
-[![JanitorAI](https://img.shields.io/badge/JanitorAI-bio%20%26%20profile%20templates-8b5cf6?style=for-the-badge)](https://janitorai.com)
+[![JanitorAI](https://img.shields.io/badge/JanitorAI-bio%20templates-8b5cf6?style=for-the-badge)](https://janitorai.com)
 [![HTML + CSS](https://img.shields.io/badge/HTML%20%2B%20CSS-inline%20%C2%B7%20no%20build-e34f8a?style=for-the-badge)](#)
-[![Templates](https://img.shields.io/badge/13%20bio%20themes-%2B%20Moonlight%20Profile-2f9fb3?style=for-the-badge)](#-the-collection)
+[![Templates](https://img.shields.io/badge/13%20bio%20themes-ready%20to%20paste-2f9fb3?style=for-the-badge)](#-the-collection)
 [![License](https://img.shields.io/badge/License-MIT-d4a24a?style=for-the-badge)](LICENSE)
 
 [Русский](README.md) · **English**
@@ -23,7 +23,7 @@
 
 ## ✨ About
 
-**CSS for Jani** is a collection of free templates for **JanitorAI**: 13 themes for a character's *Description / Bio* field and a dedicated profile design. Every template is a single self-contained HTML file with inline styles — no frameworks, no build step, no external CSS files. Open the file, copy everything, replace the placeholders with your own text and images, and paste it into the bio field.
+**CSS for Jani** is a collection of free templates for **JanitorAI**: 13 themes for a character's *Description / Bio* field. Every template is a single self-contained HTML file with inline styles — no frameworks, no build step, no external CSS files. Open the file, copy everything, replace the placeholders with your own text and images, and paste it into the bio field.
 
 What's in the box:
 
@@ -31,8 +31,7 @@ What's in the box:
 - 🗡️ **dark masculine** templates — medieval fantasy, neon cyberpunk, occult;
 - ❄️ **holiday** templates — winter, Christmas and New Year's Eve;
 - 📖 **story-driven "mafia-style" bios** — with intros, lore, bonds and character cards (texts in Russian);
-- 💾 **cyberpunk dossier** — a bio styled as a classified file from the Net;
-- 🌙 **Moonlight Profile** — a profile design with a moon, stars and a characters showcase.
+- 💾 **cyberpunk dossier** — a bio styled as a classified file from the Net.
 
 ---
 
@@ -67,11 +66,7 @@ What's in the box:
 <b>💾 Cyberpunk · Variant 05</b><br>
 <sub>Viola "Siren" — subject bio-file in the Net</sub>
 </td>
-<td align="center" width="33%">
-<a href="templates/profile-moonlight/"><img src="previews/moonlight-profile.jpg" width="250" alt="Moonlight Profile"></a><br>
-<b>🌙 Moonlight Profile</b><br>
-<sub>Profile design: moon, stars, characters</sub>
-</td>
+<td align="center" width="33%"></td>
 </tr>
 </table>
 
@@ -191,19 +186,6 @@ Details are in [`templates/cyberpunk-variant-05/README.md`](templates/cyberpunk-
 
 ---
 
-### 🌙 Moonlight Profile — profile styling
-
-A night sky, a cover banner with an animated moon, drifting clouds, shooting stars and a sheen sweep, a glowing **moon plaque** with your "about me", an `ASTRAL LINK // ONLINE` status box, Telegram / Discord pills, a gallery line and a **Characters** block with linked character cards (constellation art + avatar + bot link).
-
-- Responsive JanitorAI profile grid: phone → tablet → desktop.
-- Pure CSS `@keyframes` animations; automatically disabled under `prefers-reduced-motion`.
-
-<img src="previews/moonlight-profile.jpg" width="420" alt="Moonlight Profile">
-
-File: [`templates/profile-moonlight/moon-profile.html`](templates/profile-moonlight/moon-profile.html) · details in [`README.md`](templates/profile-moonlight/README.md).
-
----
-
 ## 🚀 How to use
 
 1. **Preview it.** Open `preview.html` inside the set's folder (or a theme file) in your browser.
@@ -221,7 +203,6 @@ File: [`templates/profile-moonlight/moon-profile.html`](templates/profile-moonli
 | **Feminine · Male · Holiday** | `#URL` (button links), `SERVER NAME`, `Telegram.`, `LINK`, `@HANDLE`, `Title`, `TEXT TEXT TEXT`, `Text`, `Text text…`. Type the character's name into the two empty tags — the large heading and the quote signature |
 | **Lore-bios** | `FAMILY IMAGE LINK HERE`, `CHARACTER IMAGE LINK HERE` (2× each), `IMAGE LINK HERE`, `ICON LINK HERE`, `BOT LINK HERE`, `DISCORD LINK HERE`, `SOCIAL LINK HERE`, `@username`, `Telegram.` + placeholder card texts |
 | **Cyberpunk · Variant 05** | `YOUR LINK` (3 portrait blocks), `your_handle`, `BOT LINK HERE` (×3), `DISCORD LINK HERE`, `TELEGRAM LINK HERE` + demo content (Viola "Siren", the "Whisper" clan, etc.) |
-| **Moonlight Profile** | `she / her`, the "about me" line, status, Telegram / Discord / gallery links, character card (name, avatar, link) |
 
 ## 💡 Tips
 
@@ -244,8 +225,7 @@ CSS-for-jani/
     ├── male/                       # 3 dark templates + preview.html + README
     ├── holiday/                    # 3 festive templates + preview.html + README
     ├── lore-bios/                  # 3 story-driven "mafia-style" bios + preview.html + README
-    ├── cyberpunk-variant-05/       # cyberpunk dossier "Viola 'Siren'" + preview.html + README
-    └── profile-moonlight/          # "Moonlight" profile design + preview.html + README
+    └── cyberpunk-variant-05/       # cyberpunk dossier "Viola 'Siren'" + preview.html + README
 ```
 
 ## 📄 License
